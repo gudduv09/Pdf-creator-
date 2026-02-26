@@ -1,0 +1,7 @@
+{
+  "name": "LuminaPress - AI eBook Architect",
+  "description": "A professional mobile-first eBook creation platform with AI-powered outlining, chapter generation, and multi-format export capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
